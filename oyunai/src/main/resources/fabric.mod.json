@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oyunai",
+  "version": "${version}",
+  "name": "Oyun AI",
+  "description": "Oyun içi yapay zeka yardımcısı: sadece sen görürsün. Tarif paneli, oyuncu sohbet kaydı.",
+  "authors": [
+    "oyunai"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tr.oyunai.OyunAI"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
